@@ -1,0 +1,133 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+* {
+    font-family: "Roboto", sans-serif;
+}
+
+html {
+    background-color: #3C3C3C;
+}
+
+nav {
+    display: flex;
+    justify-content: end;
+    gap: 10px;
+    padding: 10px;
+}
+
+.nav-text {
+    color: white;
+}
+
+.nav-icon {
+    width: 1.5rem;
+    height: 1.5rem;
+}
+
+a {
+    text-decoration: none;
+    color: black;
+}
+
+.main-section {
+    margin-top: 0.5rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+.google-logo {
+    max-width: 350px;
+    height: 200px;
+}
+
+.search-bar {
+    display: flex;
+    background-color: white;
+    padding: 4px;
+    border-radius: 28px;
+    max-width: 800px;
+    width: 100%;
+    justify-content: space-between;
+}
+
+.search-bar-left {
+    margin-left: 12px;
+}
+
+.search-bar-right {
+    margin-right: 12px;
+}
+.search-bar-left, .search-bar-right {
+    display: flex;
+    gap: 20px;
+}
+
+.search-bar-placeholder {
+    color: rgb(128, 128, 128);
+}
+
+.search-icons {
+    max-width: 30px;
+}
+
+.recent-website-cards-container {
+    display: Flex;
+}
+
+.web-card-box {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 12px;
+    margin-top: 2rem;
+}
+
+.web-card-circle {
+    padding: 5px;
+    border-radius: 50%;
+    background-color: #636363;
+}
+
+.web-card-circle img {
+    width: 50px;
+}
+
+.card-box-p {
+    color: white;
+}
+
+.web-card-box:hover {
+    background-color: rgb(113, 113, 113);
+    border-radius: 6px;
+}
+
+footer {
+    position: fixed;
+    bottom: 15px;
+    right: 30px;
+    display: flex;
+    justify-content: end;
+    box-shadow: 0 -2px 10px rgba(0,0,0,0.2);
+}
+
+.customize-chrome {
+    display: flex;
+    gap: 10px;
+    padding: 2px 8px 2px 8px;
+    background-color: #004a77ff;
+    color: white;
+    border-radius: 15px;
+    font-size: 15px;
+}
+
+.customize-chrome img {
+    width: 25px;
+}
+
+.customize-chrome:hover {
+    background-color: rgb(2, 90, 144);
+
+}
